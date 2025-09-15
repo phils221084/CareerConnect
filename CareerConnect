@@ -1,0 +1,12 @@
+# Extract the package
+tar -xzf career-connect-github.tar.gz
+cd career-connect
+
+# Initialize git
+git init
+git add .
+git commit -m "Initial commit: CareerConnect platform"
+
+# Connect to GitHub
+git remote add origin https://github.com/phils221084/career-connect.git
+git push -u origin main
